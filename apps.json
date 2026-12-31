@@ -60,14 +60,14 @@
     },
     {
       "id": "umtech_weather",
-      "name": "UMTECH Web Store güncellemeleri",
+      "name": "UMTECH WebStore güncellemeleri",
       "packageName": "com.example.umtech.weather",
       "versionCode": 5,
       "versionName": "4.0",
-      "changelog": "İlk sürüm.",
+      "changelog": "Umtech web store ile her şey tek bir uygulamada!",
       "apkUrl": "",
-      "emoji": "",
-      "description": "Hava durumu ve widget'lar."
+      "emoji": "🧩",
+      "description": "sadece web store güncellemesi olduğunda buradan güncelleyebilirsiniz"
     },
     {
       "id": "umtech_muzik",
