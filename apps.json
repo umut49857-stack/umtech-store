@@ -59,13 +59,13 @@
       "description": "Manuel ayarlı profesyonel kamera."
     },
     {
-      "id": "umtech_weather",
+      "id": "umtech_webstore",
       "name": "UMTECH WebStore güncellemeleri",
-      "packageName": "com.example.umtech.weather",
-      "versionCode": 5,
-      "versionName": "4.0",
+      "packageName": "com.example.umtechwebstore",
+      "versionCode": 6,
+      "versionName": "5.1",
       "changelog": "Umtech web store ile her şey tek bir uygulamada!",
-      "apkUrl": "",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/webstore-v5.1/webstore-v5.1.apk",
       "emoji": "🧩",
       "description": "sadece web store güncellemesi olduğunda buradan güncelleyebilirsiniz"
     },
