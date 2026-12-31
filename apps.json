@@ -20,8 +20,12 @@
       "changelog": "YENİLİKLER V.1.5 ile gelen yeni tasarım ile spped test uygulamamız sizler için daha iyiy hale getirildi!",
       "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/speedtest-v1.5/speedtest-v1.5.apk",
       "emoji": "🌐",
-      "description": "İnternet veyaq evdeki internetin hızını hem reklamsız hemde ücretsiz ölçmek için tam aradığın uygulama"
+      "description": "İnternet veya evdeki internetin hızını hem reklamsız hemde ücretsiz ölçmek için tam aradığın uygulama"
     },
+    "versionCode": 1,
+      "versionName": "1.0",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/audio-v2.0/UMTECH.Audio_v2.0.apk"
+    }
     {
       "id": "umtech_weather",
       "name": "UMTECH Hava",
