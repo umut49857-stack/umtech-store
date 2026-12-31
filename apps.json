@@ -68,13 +68,6 @@
       "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/webstore-v5.2/webstore-v5.2.apk",
       "emoji": "🧩",
       "description": "sadece web store güncellemesi olduğunda buradan güncelleyebilirsiniz"
-      "versions": [
-        {
-          "versionCode": 6,
-          "versionName": "5.1",
-          "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/webstore-v5.1/webstore-v5.1.apk"
-        }
-      ]
     },
     {
       "id": "umtech_muzik",
