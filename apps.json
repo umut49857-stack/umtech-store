@@ -4,12 +4,12 @@
       "id": "umtech_audio",
       "name": "UMTECH Audio",
       "packageName": "com.example.umtechaudio",
-      "versionCode": 2,
-      "versionName": "2.0",
-      "changelog": "Ekolayzer geçişleri ve bağlantı bildirimi iyileştirildi.",
+      "versionCode": 4,
+      "versionName": "4.1",
+      "changelog": "ekolayzer menü tasarımı yeni özellikler gibi daha fazla şey eklendi.",
       "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/audio-v2.0/UMTECH.Audio_v2.0.apk",
       "emoji": "🎧",
-      "description": "Kulaklığın için ekolayzer ve bağlantı bildirimleri."
+      "description": "Kulaklığın için aradığın uygulama tamda burada umtech audio ile sesine güzelik ekle."
     },
     {
       "id": "umtech_speedtest",
