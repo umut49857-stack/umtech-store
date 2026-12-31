@@ -8,7 +8,8 @@
       "versionName": "2.0",
       "changelog": "Ekolayzer geçişleri ve bağlantı bildirimi iyileştirildi.",
       "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/audio-v2.0/UMTECH.Audio_v2.0.apk",
-      "emoji": "🎧"
+      "emoji": "🎧",
+      "description": "Kulaklığın için ekolayzer ve bağlantı bildirimleri."
     },
     {
       "id": "umtech_speedtest",
@@ -18,7 +19,41 @@
       "versionName": "1.0",
       "changelog": "İlk sürüm.",
       "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/speedtest-v1.0/UMTECH.Speed.Test_v1.5.1.apk",
-      "emoji": "🌐"
+      "emoji": "🌐",
+      "description": "İnternet hızını ölç."
+    },
+    {
+      "id": "umtech_weather",
+      "name": "UMTECH Hava",
+      "packageName": "com.example.umtech.weather",
+      "versionCode": 5,
+      "versionName": "4.0",
+      "changelog": "İlk sürüm.",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/hava-v4.0/UMTECH.Hava.apk",
+      "emoji": "⛅",
+      "description": "Hava durumu ve widget'lar."
+    },
+    {
+      "id": "umtech_zencam",
+      "name": "UMTECH ZenCam",
+      "packageName": "com.example.umtechzencam",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "changelog": "İlk sürüm.",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/zencam-v1.0/UMTECH.ZenCam.apk",
+      "emoji": "📷",
+      "description": "Manuel ayarlı profesyonel kamera."
+    },
+    {
+      "id": "umtech_muzik",
+      "name": "UMTECH Müzik",
+      "packageName": "com.example.umtechmzik",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "changelog": "İlk sürüm.",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/muzik-v1.0/UMTECH.Muzik.apk",
+      "emoji": "🎵",
+      "description": "Müzik çalar."
     }
   ]
 }
