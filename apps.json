@@ -40,12 +40,12 @@
       "id": "umtech_weather",
       "name": "UMTECH Hava",
       "packageName": "com.example.umtech.weather",
-      "versionCode": 5,
-      "versionName": "4.0",
-      "changelog": "İlk sürüm.",
-      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/hava-v4.0/UMTECH.Hava.apk",
+      "versionCode": 7,
+      "versionName": "5.1",
+      "changelog": "Weather uygulamamıın 5.1 sürümü yayımlamıştır yepyeni özellikler sizi bekliyor",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/weather-v5.1/hava-v5.1.apk",
       "emoji": "⛅",
-      "description": "Hava durumu ve widget'lar."
+      "description": "Hava durumu her şey UMTECH Weather uygulamasında"
     },
     {
       "id": "umtech_zencam",
