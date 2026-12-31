@@ -62,10 +62,10 @@
       "id": "umtech_webstore",
       "name": "UMTECH WebStore güncellemeleri",
       "packageName": "com.example.umtechwebstore",
-      "versionCode": 6,
-      "versionName": "5.1",
+      "versionCode": 7,
+      "versionName": "5.2",
       "changelog": "Umtech web store ile her şey tek bir uygulamada!",
-      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/webstore-v5.1/webstore-v5.1.apk",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/webstore-v5.2/webstore-v5.2.apk",
       "emoji": "🧩",
       "description": "sadece web store güncellemesi olduğunda buradan güncelleyebilirsiniz"
     },
