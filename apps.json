@@ -51,12 +51,12 @@
       "id": "umtech_zencam",
       "name": "UMTECH ZenCam",
       "packageName": "com.example.umtechzencam",
-      "versionCode": 1,
-      "versionName": "1.0",
-      "changelog": "İlk sürüm.",
-      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/zencam-v1.0/UMTECH.ZenCam.apk",
+      "versionCode": 5,
+      "versionName": "5.0",
+      "changelog": "yeni uygulama web stora eklendi",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/zencam-v5.0/zencam-v5.0.apk",
       "emoji": "📷",
-      "description": "Manuel ayarlı profesyonel kamera."
+      "description": "daha profesyonel ftoğraflar için ZenCam tam sana göre"
     },
     {
       "id": "umtech_webstore",
