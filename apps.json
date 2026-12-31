@@ -59,6 +59,17 @@
       "description": "Manuel ayarlı profesyonel kamera."
     },
     {
+      "id": "umtech_weather",
+      "name": "UMTECH Web Store güncellemeleri",
+      "packageName": "com.example.umtech.weather",
+      "versionCode": 5,
+      "versionName": "4.0",
+      "changelog": "İlk sürüm.",
+      "apkUrl": "",
+      "emoji": "",
+      "description": "Hava durumu ve widget'lar."
+    },
+    {
       "id": "umtech_muzik",
       "name": "UMTECH Müzik",
       "packageName": "com.example.umtechmzik",
