@@ -80,12 +80,12 @@
       "id": "umtech_muzik",
       "name": "UMTECH Müzik",
       "packageName": "com.example.umtechmzik",
-      "versionCode": 1,
-      "versionName": "1.0",
-      "changelog": "YAKINDA",
-      "apkUrl": "",
+      "versionCode": 5,
+      "versionName": "2.0",
+      "changelog": "UMTECH müzik ile her dinlediğin daha keyifli",
+      "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/muzik-v2.0/muzik-v.2.0.apk",
       "emoji": "🎵",
-      "description": "YAKINDA SİZLERLE"
+      "description": "v2.0 sürümünde yenilikler yeni menü yeni tasarım yeni animasyonlar eklendi v2.0 yayımlandı"
     }
   ]
 }
