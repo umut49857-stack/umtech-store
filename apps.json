@@ -67,7 +67,7 @@
       "changelog": "Umtech web store ile her şey tek bir uygulamada!",
       "apkUrl": "https://github.com/umut49857-stack/umtech-store/releases/download/webstore-v5.2/webstore-v5.2.apk",
       "emoji": "🧩",
-      "description": "sadece web store güncellemesi olduğunda buradan güncelleyebilirsiniz"
+      "description": "sadece web store güncellemesi olduğunda buradan güncelleyebilirsiniz",
       "versions": [
         {
           "versionCode": 6,
